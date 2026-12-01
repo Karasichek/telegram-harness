@@ -15,8 +15,8 @@ local C = {
   allowed_users = csv_set(os.getenv('ALLOWED_USERS')), -- пусто = разрешить всех (небезопасно, но совместимо)
 
   out_chat = os.getenv('TG_CHAT') or '-1003627991849',
-  model    = os.getenv('GROQ_MODEL') or 'openai/gpt-oss-120b',
-  or_model = os.getenv('OPENROUTER_MODEL') or 'google/gemma-4-31b-it:free',
+  model    = os.getenv('GROQ_MODEL') or 'qwen/qwen3.8-27b',
+  or_model = os.getenv('OPENROUTER_MODEL') or 'openrouter/free',
   temperature = 0.3,
   debug = not not ((os.getenv('DEBUG') or os.getenv('HARNESS_DEBUG') or ''):match('^[1tyTY]')),
 

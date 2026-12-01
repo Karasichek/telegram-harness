@@ -40,7 +40,7 @@ All behavior is defined in `config.lua` and exported as `return C`. Secrets are 
 | `groq_key` | `GROQ_API_KEY` | — | Groq API key (required for Groq calls) |
 | `allowed_users` | `ALLOWED_USERS` | empty set | CSV of Telegram user IDs allowed to use bot; empty = allow all |
 | `out_chat` | `TG_CHAT` | `-1003627991849` | Target channel/chat id |
-| `model` | `GROQ_MODEL` | `openai/gpt-oss-120b` | Groq chat model |
+| `model` | `GROQ_MODEL` | `qwen/qwen3.8-27b` | Groq chat model |
 | `temperature` | — | `0.3` | Groq temperature |
 | `debug` | `DEBUG` / `HARNESS_DEBUG` | false | Debug logging to stderr (`1/t/y`) |
 | `home`, `dir` | — | resolved | Home and package directory |

@@ -82,7 +82,7 @@ local function groq(system, user)
     if out then return out end
   end
   if C.openrouter_key then
-    return groq_try('https://openrouter.ai/api/v1/chat/completions', C.openrouter_key, C.or_model or 'google/gemma-4-31b-it:free', system, user)
+    return groq_try('https://openrouter.ai/api/v1/chat/completions', C.openrouter_key, C.or_model or 'openrouter/free', system, user)
   end
   return nil, 'no GROQ_API_KEY/OPENROUTER_API_KEY'
 end
